@@ -9,7 +9,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "puppeteer": "^18.2.1",
-    "sharp": "^0.31.1"
+    "puppeteer": "^25.0.4",
+    "sharp": "^0.34.5"
   }
 }
